@@ -459,5 +459,9 @@
     {
         "title": "بخصوص الالتحاق بالتكوين في الدكتوراه الطور الثالث من أجل الحصول على شهادة الدكتوراه بالنسبة لحاملي شهادة الماجستير بتقدير قريب من الحسن على الأقل بعنوان السنة الجامعية 2026/2027",
         "link": "https://www.univ-eloued.dz/ar/%d8%a8%d8%ae%d8%b5%d9%88%d8%b5-%d8%a7%d9%84%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%82-%d8%a8%d8%a7%d9%84%d8%aa%d9%83%d9%88%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d9%83%d8%aa%d9%88%d8%b1%d8%a7%d9%87/"
+    },
+    {
+        "title": "[quantum-science] In one week: Join UNESCO in celebrating the first International Day of Engagement in Science for Sustainable Development – 27 November 2026",
+        "link": "https://www.univ-eloued.dz/ar/quantum-science-in-one-week-join-unesco-in-celebrating-the-first-international-day-of-engagement-in-science-for-sustainable-development-27-november-2026/"
     }
 ]
