@@ -463,5 +463,9 @@
     {
         "title": "[quantum-science] In one week: Join UNESCO in celebrating the first International Day of Engagement in Science for Sustainable Development – 27 November 2026",
         "link": "https://www.univ-eloued.dz/ar/quantum-science-in-one-week-join-unesco-in-celebrating-the-first-international-day-of-engagement-in-science-for-sustainable-development-27-november-2026/"
+    },
+    {
+        "title": "محضر نتائج المتأهلين للدور النهائي من المسابقة الوطنية الجامعية ” التنشيط على الركح ” الطبعة الثامنة",
+        "link": "https://www.univ-eloued.dz/ar/p_rf-tan-rok/"
     }
 ]
