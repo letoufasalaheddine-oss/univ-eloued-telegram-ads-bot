@@ -491,5 +491,9 @@
     {
         "title": "إعلان عن ثلاثة مناصب شاغرة بالجامعة الإسلامية للتكنولوجيا",
         "link": "https://www.univ-eloued.dz/ar/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%ab%d9%84%d8%a7%d8%ab%d8%a9-%d9%85%d9%86%d8%a7%d8%b5%d8%a8-%d8%b4%d8%a7%d8%ba%d8%b1%d8%a9-%d8%a8%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a9-%d8%a7%d9%84-2/"
+    },
+    {
+        "title": "Erasmus+ KA171 | Student Mobility for Studies Poland • Second Semester 2026/2027",
+        "link": "https://www.univ-eloued.dz/ar/vice-rectorate-for-external-relations-call-for-applications-m2-students/"
     }
 ]
