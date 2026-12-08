@@ -495,5 +495,9 @@
     {
         "title": "Erasmus+ KA171 | Student Mobility for Studies Poland • Second Semester 2026/2027",
         "link": "https://www.univ-eloued.dz/ar/vice-rectorate-for-external-relations-call-for-applications-m2-students/"
+    },
+    {
+        "title": "Prix UNESCO-Kalinga de vulgarisation scientifique – Édition 2026-2027",
+        "link": "https://www.univ-eloued.dz/ar/prix-unesco-kalinga-de-vulgarisation-scientifique-edition-2026-2027/"
     }
 ]
