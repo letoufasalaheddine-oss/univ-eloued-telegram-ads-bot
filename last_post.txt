@@ -503,5 +503,9 @@
     {
         "title": "Erasmus+ KA171 | Student Mobility for Studies Poland • Second Semester 2026/2027",
         "link": "https://www.univ-eloued.dz/ar/vice-rectorate-for-external-relations-call-for-applications-m2-students-2/"
+    },
+    {
+        "title": "فتح باب الترشح لبرنامج (SUSI) الأمريكي لسنة 2027",
+        "link": "https://www.univ-eloued.dz/ar/%d9%81%d8%aa%d8%ad-%d8%a8%d8%a7%d8%a8-%d8%a7%d9%84%d8%aa%d8%b1%d8%b4%d8%ad-%d9%84%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-susi-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d9%84%d8%b3%d9%86%d8%a9-2/"
     }
 ]
