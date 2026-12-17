@@ -515,5 +515,9 @@
     {
         "title": "Erasmus+ Hellenic Mediterranean University (HMU),Greece",
         "link": "https://www.univ-eloued.dz/ar/erasmus-hellenic-mediterranean-university-hmu-greece/"
+    },
+    {
+        "title": "إعلان عن تنظيـم مسابقـةالدكتوراه في إطـار مدرسة الدكتوراه الوطنية الأمير عبد القادر الفكر والدولة والإرث الإنساني 2026-2027",
+        "link": "https://www.univ-eloued.dz/ar/ann_doc2026/"
     }
 ]
